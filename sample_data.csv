@@ -1,0 +1,4 @@
+patient_id,name,age,symptoms
+101,Alex Example,20,"Fever; Cough"
+102,Sam Example,22,"Headache; Tiredness"
+103,Jordan Example,19,"Stomach pain; Nausea"

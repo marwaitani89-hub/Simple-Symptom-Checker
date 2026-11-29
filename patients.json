@@ -1,0 +1,20 @@
+[
+    {
+        "patient_id": "P101",
+        "name": "Alex Example",
+        "age": 20,
+        "symptoms": [
+            "Fever",
+            "Cough"
+        ]
+    },
+    {
+        "patient_id": "P102",
+        "name": "Sam Example",
+        "age": 24,
+        "symptoms": [
+            "Headache",
+            "Tiredness"
+        ]
+    }
+]
